@@ -1,14 +1,35 @@
-- 👋 Hello there! I'm Anchal Bhargava, a passionate software developer with a rich background of 7 years in the tech industry. Throughout my journey, I've embraced the evolution of technology, tackling diverse challenges and consistently enhancing my skill set. My secret weapon? An innate ability to learn new technologies and concepts at lightning speed.
-- 🌱 From my early days of writing simple scripts to architecting complex, scalable systems, my career has been a thrilling ride through the vast landscape of software development. I've had the pleasure of working with brilliant minds.
-- 💻 Technical Expertise:
-  **Languages**: Java, Spring, SpringBoot, Hibernate, Groovy<br>
-  **Frameworks & Libraries**: Angular<br>
-  **Databases**: MySQL, Oracle<br>
-  **Cloud Platforms**: AWS<br>
-  **DevOps & CI/CD**: Docker, Jenkins, Kubernetes, GitLab CI<br>
-  **Agile Methodologies**: Scrum, Agile<br>
+# 👋 Hi, I’m Anchal
 
-<!---
-anchal-b/anchal-b is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Passionate Backend & Security Developer
+
+I build secure, scalable REST APIs using Java & Spring Boot.  
+I’m currently working on AppSec projects that prevent OWASP Top 10 vulnerabilities.
+
+---
+
+## Skills
+
+- Java, Spring Boot, JDBC
+- Secure Coding, OWASP mitigation
+- JWT & BCrypt authentication
+- Docker & DevOps basics
+- REST API development
+- Eager to learn new things
+
+---
+
+##  Featured Projects
+
+### secure-spring-boot-api
+Secure REST API with:
+- BCrypt password hashing
+- JWT authentication
+- SQL injection prevention
+- OWASP Dependency Scanning
+- Docker support
+
+Explore: https://github.com/anchal-b/secure-spring-boot-api
+
+---
+
+📫 Find me on LinkedIn: https://www.linkedin.com/in/anchal-bhargava
