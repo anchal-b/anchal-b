@@ -3,7 +3,7 @@
 
 ### AI Operations | Cybersecurity | Software Engineering
 
-I'm a technology professional with **6+ years of experience** across enterprise software engineering, financial services, and AI operations. Currently pursuing my **M.S. in Cybersecurity at New York University** and working in **Ethics & AI Operations at Johnson & Johnson**.
+I'm a technology professional with **6 years of experience** across enterprise software engineering, financial services, and AI operations. Currently pursuing my **M.S. in Cybersecurity at New York University** and working in **Ethics & AI Operations at Johnson & Johnson**.
 
 I'm passionate about the intersection of **Artificial Intelligence, Technology, Business Strategy, and Cybersecurity** — exploring how emerging technologies can be responsibly adopted to solve business problems, improve operational efficiency, and drive innovation.
 
