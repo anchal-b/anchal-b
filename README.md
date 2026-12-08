@@ -50,13 +50,13 @@ I'm passionate about the intersection of **Artificial Intelligence, Technology, 
 
 ### 🔐 Secure REST API & Enterprise Risk Assessment
 
-**Technologies:** Java, Spring Boot, MySQL, JWT, OWASP Top 10, NIST CSF
+**Technologies:** Java 17, Spring Boot 3, Spring Security, JWT, BCrypt, H2, JUnit 5, Docker, GitHub Actions, OWASP Top 10, NIST CSF
 
-- Developed a secure REST API with JWT authentication and role-based access control.
-- Implemented input validation, parameterized queries, and BCrypt password hashing.
-- Conducted STRIDE-based threat modeling and qualitative risk assessments.
-- Documented security threats, mitigation strategies, and controls in a risk register.
-- Incorporated dependency scanning and application security best practices.
+- Built a deliberately vulnerable baseline, then a hardened version, with tests proving each attack fails against the fix.
+- JWT authentication, role-based access control, BCrypt password hashing and account lockout.
+- Prevented SQL injection with parameterized queries and input validation.
+- Full STRIDE threat model and risk register mapped to NIST CSF and ISO 27001.
+- OWASP dependency scanning and automated security tests in CI.
 
 ---
 
